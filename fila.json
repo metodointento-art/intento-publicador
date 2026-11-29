@@ -883,14 +883,14 @@
           "alt_text": ""
         }
       ],
-      "status": "agendado",
+      "status": "publicado",
       "palavra_chave": "Salvar e enviar, sem palavra-chave",
       "pasta": "17 - 29-11 dom - quatro a seis horas por dia",
       "aprovado_em": "2026-11-27T23:43:13-03:00",
-      "container_id": null,
-      "media_id": null,
-      "permalink": null,
-      "publicado_em": null,
+      "container_id": "17953490469360306",
+      "media_id": "17959571772272671",
+      "permalink": "https://www.instagram.com/p/DgV2nePATC9/",
+      "publicado_em": "2026-11-29T19:00:45-03:00",
       "erro": null,
       "tentativas": 0
     },
