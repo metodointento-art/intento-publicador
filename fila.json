@@ -1027,6 +1027,48 @@
       "publicado_em": null,
       "erro": null,
       "tentativas": 0
+    },
+    {
+      "id": "2026-12-03-aluno-N14-F2-lote2",
+      "lote": "lote2",
+      "publicar_em": "2026-12-03T19:00:00-03:00",
+      "legenda": "Pedir para a IA resolver a questão parece estudo. Um estudo mostrou que isso derruba a nota.\n\nPesquisadores acompanharam quase mil alunos do ensino médio em aulas de matemática. Uma parte treinou com uma versão do GPT-4 parecida com o ChatGPT, que dava as respostas. Com a IA aberta, os acertos no treino subiram 48%. Na prova, sem ela, esses alunos tiraram 17% a menos do que quem treinou sem IA. Os autores concluem que a IA virou muleta, porque os alunos a usaram para não pensar. O estudo mediu só o curto prazo.\n\nNo mesmo estudo, outra versão da IA não dava a resposta, só pistas. Quem treinou com ela ficou parecido com quem nunca usou.\n\nDá para usar a IA a seu favor com o método socrático, o ensino por perguntas. Tente a questão primeiro. Se travar, peça: \"Não me dê a resposta. Me faça uma pergunta por vez até eu chegar nela.\"\n\nSalva para o próximo estudo com IA, e manda para quem cola tudo na IA.\n\nFonte: Bastani e colegas, \"Generative AI without guardrails can harm learning: Evidence from high school mathematics\", PNAS, 2025.\n\n@metodointento",
+      "imagens": [
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/14-03-12-qui-como-a-ia-derruba-a-nota/01.jpg",
+          "alt_text": "Capa: Pare de se sabotar estudando com IA. Imagem: ."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/14-03-12-qui-como-a-ia-derruba-a-nota/02.jpg",
+          "alt_text": "−17% na prova sem a IA. Num estudo de 2025, quase mil alunos do ensino médio treinaram matemática com uma IA que dava a resposta. Na prova, sem ela, foram pior do que quem nunca usou."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/14-03-12-qui-como-a-ia-derruba-a-nota/03.jpg",
+          "alt_text": "Por que a IA vira muleta. Os autores do estudo concluem que os alunos usaram a IA para não pensar. A resposta vem pronta: Você cola a questão e ela resolve em segundos; O treino parece render: Com a IA aberta, os acertos subiram 48%; O aprendizado não fica: Quem fez a parte difícil foi a IA."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/14-03-12-qui-como-a-ia-derruba-a-nota/04.jpg",
+          "alt_text": "Use a IA como Sócrates. No método socrático, o professor ensina por perguntas. A IA não entrega a resposta: ela pergunta até você chegar nela sozinho."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/14-03-12-qui-como-a-ia-derruba-a-nota/05.jpg",
+          "alt_text": "Peça perguntas, e não a resposta. No mesmo estudo, a IA que só dava pistas não derrubou a nota. Muleta: “Resolve essa questão pra mim.”; Método socrático: “Não me dê a resposta. Me faça uma pergunta por vez até eu chegar nela.”."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/14-03-12-qui-como-a-ia-derruba-a-nota/06.jpg",
+          "alt_text": "Conhece alguém que cola tudo na IA? Salva e manda este post para essa pessoa hoje."
+        }
+      ],
+      "status": "agendado",
+      "palavra_chave": "Salvar e enviar, sem palavra-chave",
+      "pasta": "14 - 03-12 qui - como a ia derruba a nota",
+      "aprovado_em": "2026-12-01T17:09:03-03:00",
+      "container_id": null,
+      "media_id": null,
+      "permalink": null,
+      "publicado_em": null,
+      "erro": null,
+      "tentativas": 0
     }
   ]
 }
