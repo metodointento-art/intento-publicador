@@ -925,7 +925,7 @@
           "alt_text": "Quer outro plano para 2027? Comenta APLICAÇÃO. da nossa assessoria no link da bio. As vagas são limitadas a 100 alunos por ano."
         }
       ],
-      "status": "agendado",
+      "status": "atrasado",
       "palavra_chave": "APLICAÇÃO",
       "pasta": "22 - 30-11 seg - e se eu nao passar",
       "aprovado_em": "2026-11-27T23:43:13-03:00",
@@ -933,7 +933,7 @@
       "media_id": null,
       "permalink": null,
       "publicado_em": null,
-      "erro": null,
+      "erro": "a rodada chegou 5:07:37 depois do horário",
       "tentativas": 0
     },
     {
