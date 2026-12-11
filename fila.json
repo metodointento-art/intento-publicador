@@ -1069,6 +1069,354 @@
       "publicado_em": "2026-12-04T19:00:34-03:00",
       "erro": null,
       "tentativas": 0
+    },
+    {
+      "id": "2026-12-11-aluno-A25-F2-lote2",
+      "lote": "lote2",
+      "publicar_em": "2026-12-11T19:00:00-03:00",
+      "legenda": "Mais um ano no cursinho vai mudar o quê? Antes de repetir 2026, vale desconfiar de duas certezas.\n\n“Em 2027 eu já chego na frente.” Em fevereiro, a matéria recomeça pra turma toda, inclusive a parte que você já sabe.\n\n“Faltou eu me esforçar mais.” Esforço você teve. A pergunta é pra onde ele foi: mais horas na matéria que você já sabe, ou horas nos seus erros, com questão corrigida.\n\nAntes de fazer a mesma coisa por mais um ano, se pergunte: o que eu fiz que não deu certo? E como vou saber que estou no caminho certo, antes de o simulado dizer?\n\nNa Intento, quem responde é o seu mentor, aprovado em medicina. Ele olha o que não deu certo e ajusta seu plano toda semana no app. No link da bio tem a aplicação para a nossa assessoria. As vagas são limitadas a 100 alunos por ano.\n\n@metodointento",
+      "imagens": [
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/25-11-12-sex-mais-um-ano-no-cursinho/01.jpg",
+          "alt_text": "Capa: Mais um ano no cursinho vai mudar o quê?. Imagem: Auditório de cursinho lotado, visto da última fileira, com os alunos de costas e o professor pequeno lá na frente, em preto e branco. Gerada na Algrow (nano-banana-pro) em 30/11/2026."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/25-11-12-sex-mais-um-ano-no-cursinho/02.jpg",
+          "alt_text": "Um ano inteiro na sala, e a nota não veio. Você foi às aulas e fez os simulados. Agora a dúvida: repetir tudo em 2027?"
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/25-11-12-sex-mais-um-ano-no-cursinho/03.jpg",
+          "alt_text": "“Em 2027 eu já chego na frente”. Em fevereiro, a matéria recomeça pra turma toda. Inclusive a parte que você já sabe."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/25-11-12-sex-mais-um-ano-no-cursinho/04.jpg",
+          "alt_text": "“Faltou eu me esforçar mais”. Faltou esforço, ou faltou direção pro esforço? Mais do mesmo: Mais horas, Na matéria que já sabe, Simulado surpreende; Esforço com direção: Horas nos seus erros, Questão corrigida, Você vê o avanço."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/25-11-12-sex-mais-um-ano-no-cursinho/05.jpg",
+          "alt_text": "Antes de fazer a mesma coisa por mais um ano. Se pergunte isto: O que eu fiz que não deu certo?: Em que matéria, em que tipo de questão; Como vou saber que estou no caminho certo?: Antes de o simulado dizer."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/25-11-12-sex-mais-um-ano-no-cursinho/06.jpg",
+          "alt_text": "Na Intento, o mentor responde. Aprovado em medicina, ele olha o que não deu certo e ajusta seu plano toda semana no app."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/25-11-12-sex-mais-um-ano-no-cursinho/07.jpg",
+          "alt_text": "Quer alguém olhando seus erros em 2027? Comenta APLICAÇÃO. da nossa assessoria no link da bio. As vagas são limitadas a 100 alunos por ano."
+        }
+      ],
+      "status": "agendado",
+      "palavra_chave": "APLICAÇÃO",
+      "pasta": "25 - 11-12 sex - mais um ano no cursinho",
+      "aprovado_em": "2026-12-11T01:25:45-03:00",
+      "container_id": null,
+      "media_id": null,
+      "permalink": null,
+      "publicado_em": null,
+      "erro": null,
+      "tentativas": 0
+    },
+    {
+      "id": "2026-12-12-aluno-A26-F2-lote2",
+      "lote": "lote2",
+      "publicar_em": "2026-12-12T19:00:00-03:00",
+      "legenda": "Pare de perder tempo assistindo aula. O maior erro de quem quer medicina é assistir horas de forma passiva.\n\nAchando que absorve tudo por osmose. Em Harvard, mediram a sensação e a nota.\n\nOs mesmos alunos de física passaram por dois tipos de aula. Numa, um professor muito bem avaliado explicava. Na outra, eles resolviam problemas em grupo, com o professor ajudando. Na aula explicada, acharam que aprenderam mais. No teste, a nota foi maior na outra.\n\nVer alguém resolver parece fácil, porque cada passo faz sentido. Na prova, ninguém mostra o próximo.\n\nDá pra usar a videoaula a seu favor: quando o professor for resolver, pause e tente sozinho. Depois compare.\n\nSalva pra próxima aula, e manda pra quem assiste tudo em velocidade dobrada.\n\nFonte: Deslauriers, McCarty, Miller, Callaghan e Kestin, \"Measuring actual learning versus feeling of learning in response to being actively engaged in the classroom\", PNAS, 2019.\n\n@metodointento",
+      "imagens": [
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/26-12-12-sab-pare-de-maratonar-videoaula/01.jpg",
+          "alt_text": "Capa: Pare de perder tempo assistindo aula. Imagem: ."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/26-12-12-sab-pare-de-maratonar-videoaula/02.jpg",
+          "alt_text": "O maior erro de quem quer medicina. Passar horas assistindo aula de forma passiva, achando que absorve tudo por osmose."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/26-12-12-sab-pare-de-maratonar-videoaula/03.jpg",
+          "alt_text": "Harvard testou dois tipos de aula. Os mesmos alunos, nas duas aulas de física. Professor explicando: Os alunos acharam que aprenderam mais; Alunos resolvendo: Os alunos acharam que aprenderam menos."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/26-12-12-sab-pare-de-maratonar-videoaula/04.jpg",
+          "alt_text": "A nota foi maior na outra aula. Justo na que pareceu render menos."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/26-12-12-sab-pare-de-maratonar-videoaula/05.jpg",
+          "alt_text": "Ver resolver parece fácil. Cada passo do professor faz sentido. Na prova, ninguém mostra o próximo."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/26-12-12-sab-pare-de-maratonar-videoaula/06.jpg",
+          "alt_text": "Pause antes da resolução. Tente sozinho primeiro. Depois compare com o que o professor fez."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/26-12-12-sab-pare-de-maratonar-videoaula/07.jpg",
+          "alt_text": "Conhece alguém que assiste aula em velocidade dobrada? Salva e manda este post para essa pessoa hoje."
+        }
+      ],
+      "status": "agendado",
+      "palavra_chave": "Salvar e enviar, sem palavra-chave",
+      "pasta": "26 - 12-12 sab - pare de maratonar videoaula",
+      "aprovado_em": "2026-12-11T01:25:45-03:00",
+      "container_id": null,
+      "media_id": null,
+      "permalink": null,
+      "publicado_em": null,
+      "erro": null,
+      "tentativas": 0
+    },
+    {
+      "id": "2026-12-13-aluno-A27-F2-lote2",
+      "lote": "lote2",
+      "publicar_em": "2026-12-13T19:00:00-03:00",
+      "legenda": "Depois do Enem, parece que todo mundo foi bem. Esse incômodo tem 70 anos de pesquisa.\n\nE começa por uma coisa que falta até janeiro: a sua nota.\n\nEm 1954, o psicólogo Leon Festinger descreveu a regra: quando não existe uma medida objetiva, a pessoa se avalia comparando com os outros. Até a nota oficial sair, a única medida à mão é o grupo.\n\nE a comparação cobra. Em 2013, pesquisadores da Universidade de Michigan mandaram mensagens de texto 5 vezes por dia, por duas semanas, para 82 jovens. Quanto mais eles tinham usado o Facebook desde a mensagem anterior, pior se sentiam na seguinte. Conversar pessoalmente não teve esse efeito.\n\nO grupo ainda mostra só um recorte: quem foi bem conta, quem foi mal fica quieto. É com esse recorte que você se compara.\n\nTroque a régua. Compare a prova com o seu último simulado: o que subiu e o que ainda trava. Esse número é seu e serve para 2027, passe você agora ou não.\n\nSalva pros dias de grupo agitado, e manda pra quem está se comparando com todo mundo.\n\nFontes: Festinger, \"A theory of social comparison processes\", Human Relations, 1954. Kross e colegas, \"Facebook use predicts declines in subjective well-being in young adults\", PLOS ONE, 2013.\n\n@metodointento",
+      "imagens": [
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/27-13-12-dom-todo-mundo-foi-bem-menos-voce/01.jpg",
+          "alt_text": "Capa: Todo mundo foi bem no Enem, menos você?. Imagem: ."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/27-13-12-dom-todo-mundo-foi-bem-menos-voce/02.jpg",
+          "alt_text": "Esse incômodo tem 70 anos de pesquisa. E começa por uma coisa que falta até janeiro: a sua nota."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/27-13-12-dom-todo-mundo-foi-bem-menos-voce/03.jpg",
+          "alt_text": "Sem medida, a gente se compara. Leon Festinger, 1954: sem uma medida objetiva, a pessoa se avalia pelos outros. Até a nota sair, a medida é o grupo."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/27-13-12-dom-todo-mundo-foi-bem-menos-voce/04.jpg",
+          "alt_text": "Quanto mais olhava, pior se sentia. Michigan, 2013: jovens checados 5 vezes por dia, por 2 semanas. Quanto mais tinham usado o Facebook, pior estavam na mensagem seguinte."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/27-13-12-dom-todo-mundo-foi-bem-menos-voce/05.jpg",
+          "alt_text": "E o grupo mostra só quem foi bem. Quem foi mal não manda mensagem. Você se compara com o recorte."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/27-13-12-dom-todo-mundo-foi-bem-menos-voce/06.jpg",
+          "alt_text": "Troque a régua. O grupo: Sensação, sem nota, de quem resolveu falar; Seu último simulado: O que subiu e o que ainda trava. Serve pra 2027."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/27-13-12-dom-todo-mundo-foi-bem-menos-voce/07.jpg",
+          "alt_text": "Conhece alguém que vive comparando a prova com a dos outros? Salva e manda este post para essa pessoa hoje."
+        }
+      ],
+      "status": "agendado",
+      "palavra_chave": "Salvar e enviar, sem palavra-chave",
+      "pasta": "27 - 13-12 dom - todo mundo foi bem menos voce",
+      "aprovado_em": "2026-12-11T01:25:45-03:00",
+      "container_id": null,
+      "media_id": null,
+      "permalink": null,
+      "publicado_em": null,
+      "erro": null,
+      "tentativas": 0
+    },
+    {
+      "id": "2026-12-14-aluno-A28-F2-lote2",
+      "lote": "lote2",
+      "publicar_em": "2026-12-14T19:00:00-03:00",
+      "legenda": "“Em 2027 vai ser diferente” é meta. Quase ninguém faz o que decidiu, e um experimento de 1997 achou o que muda isso.\n\nNa Universidade de Munique, estudantes tinham dois dias depois da véspera de Natal para escrever um relatório sobre ela. Metade decidiu antes quando e onde ia escrever, como “logo depois do café, num canto quieto da sala”. Entre os relatórios que voltaram, 71% desse grupo foram escritos no prazo. Do outro grupo, 32%. Uma revisão de 2006, com 94 estudos, achou o mesmo efeito.\n\nPara 2027, fica assim: “Se for segunda, depois do almoço, na sala, faço a lista de funções.”\n\nNa Intento, seu mentor é aprovado em medicina e monta com você o plano de cada semana no app. No link da bio tem a aplicação para a nossa assessoria. As vagas são limitadas a 100 alunos por ano.\n\nFontes: Gollwitzer e Brandstätter, \"Implementation intentions and effective goal pursuit\", Journal of Personality and Social Psychology, 1997. Gollwitzer e Sheeran, Advances in Experimental Social Psychology, 2006.\n\n@metodointento",
+      "imagens": [
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/28-14-12-seg-meta-de-2027-nao-sai-do-papel/01.jpg",
+          "alt_text": "Capa: Por que a sua meta de 2027 não vai sair do papel. Imagem: ."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/28-14-12-seg-meta-de-2027-nao-sai-do-papel/02.jpg",
+          "alt_text": "Quase ninguém faz o que decidiu. Um experimento de 1997 mediu isso. E achou o que muda o resultado."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/28-14-12-seg-meta-de-2027-nao-sai-do-papel/03.jpg",
+          "alt_text": "O experimento: uma tarefa no Natal. Universidade de Munique: estudantes tinham 2 dias pra escrever sobre a véspera de Natal. Metade decidiu antes quando e onde escrever."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/28-14-12-seg-meta-de-2027-nao-sai-do-papel/04.jpg",
+          "alt_text": "71% escreveram no prazo. Entre quem decidiu quando e onde. Dos outros, 32%."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/28-14-12-seg-meta-de-2027-nao-sai-do-papel/05.jpg",
+          "alt_text": "O seu, pra segunda-feira. No estudo, era “logo depois do café, num canto quieto da sala”. Se for segunda, depois do almoço (quando) na sala (onde) faço a lista de funções (o quê)."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/28-14-12-seg-meta-de-2027-nao-sai-do-papel/06.jpg",
+          "alt_text": "Na Intento, a meta vira a semana. Seu mentor, aprovado em medicina, monta com você o plano de cada semana no app."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/28-14-12-seg-meta-de-2027-nao-sai-do-papel/07.jpg",
+          "alt_text": "Quer começar 2027 com um plano de verdade? Comenta APLICAÇÃO. da nossa assessoria no link da bio. As vagas são limitadas a 100 alunos por ano."
+        }
+      ],
+      "status": "agendado",
+      "palavra_chave": "APLICAÇÃO",
+      "pasta": "28 - 14-12 seg - meta de 2027 nao sai do papel",
+      "aprovado_em": "2026-12-11T01:25:45-03:00",
+      "container_id": null,
+      "media_id": null,
+      "permalink": null,
+      "publicado_em": null,
+      "erro": null,
+      "tentativas": 0
+    },
+    {
+      "id": "2026-12-15-aluno-A29-F2-lote2",
+      "lote": "lote2",
+      "publicar_em": "2026-12-15T19:00:00-03:00",
+      "legenda": "Como chegar na prova sem esquecer o que você estudou em janeiro? De janeiro a novembro são dez meses.\n\nA data da revisão decide o que chega lá.\n\nEm 2008, pesquisadores da Universidade da Califórnia em San Diego testaram 1.354 pessoas pela internet. Cada uma aprendeu 32 fatos, revisou uma vez, de zero a 105 dias depois, e fez a prova de 7 dias a 1 ano depois da revisão.\n\nA data certa dependeu da prova. Prova em 7 dias: revisar 1 dia depois. Em 35 dias: 11 dias depois. Em 70 dias: 21. Em 1 ano: 21. Para o Enem de novembro, a primeira revisão do que você estuda agora é umas três semanas depois, e não no dia seguinte.\n\nCom o mesmo tempo de estudo, quem revisou na data certa lembrou 64% a mais do que quem revisou no mesmo dia. Só mudou o dia.\n\nSalva pra montar o seu calendário de 2027, e manda pra quem começa a estudar em janeiro.\n\nFonte: Cepeda, Vul, Rohrer, Wixted e Pashler, \"Spacing effects in learning: a temporal ridgeline of optimal retention\", Psychological Science, 2008.\n\n@metodointento",
+      "imagens": [
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/29-15-12-ter-voce-revisa-na-hora-errada/01.jpg",
+          "alt_text": "Capa: Como chegar na prova sem esquecer o que estudei em janeiro?. Imagem: Papel quadriculado com a curva do esquecimento desenhada a caneta: cai, e cada revisão a empurra de volta, com intervalos cada vez maiores. Gerada na Algrow (nano-banana-pro) em 11/12/2026."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/29-15-12-ter-voce-revisa-na-hora-errada/02.jpg",
+          "alt_text": "De janeiro a novembro são dez meses. O que você estuda agora precisa chegar lá. Um estudo mediu a data certa de revisar."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/29-15-12-ter-voce-revisa-na-hora-errada/03.jpg",
+          "alt_text": "1.354 pessoas e um ano de prova. Califórnia, 2008: cada um revisou uma vez, de zero a 105 dias depois de estudar. A prova veio de 7 dias a 1 ano depois."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/29-15-12-ter-voce-revisa-na-hora-errada/04.jpg",
+          "alt_text": "A data certa depende da prova. Pra novembro, a primeira revisão é umas três semanas depois. 7 dias: Revise depois de 1 dia; 35 dias: Revise depois de 11 dias; 70 dias: Revise depois de 21 dias; 1 ano: Revise depois de 21 dias."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/29-15-12-ter-voce-revisa-na-hora-errada/05.jpg",
+          "alt_text": "Na data certa, 64% a mais. Foi quanto lembraram a mais, com o mesmo tempo de estudo. Só mudou o dia da revisão."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/29-15-12-ter-voce-revisa-na-hora-errada/06.jpg",
+          "alt_text": "Conhece alguém que começa a estudar em janeiro? Salva e manda este post para essa pessoa hoje."
+        }
+      ],
+      "status": "agendado",
+      "palavra_chave": "SALVA",
+      "pasta": "29 - 15-12 ter - voce revisa na hora errada",
+      "aprovado_em": "2026-12-11T01:25:45-03:00",
+      "container_id": null,
+      "media_id": null,
+      "permalink": null,
+      "publicado_em": null,
+      "erro": null,
+      "tentativas": 0
+    },
+    {
+      "id": "2026-12-16-aluno-A30-F2-lote2",
+      "lote": "lote2",
+      "publicar_em": "2026-12-16T19:00:00-03:00",
+      "legenda": "Explique a fórmula da densidade sem olhar: por que massa dividida por volume?\n\nSe travou, você reconhece a fórmula, mas ainda não aprendeu.\n\nNuma pesquisa de 2002, em Yale, os psicólogos Leonid Rozenblit e Frank Keil pediram que as pessoas dessem uma nota para o quanto entendiam de objetos do dia a dia, como a descarga. Depois, pediram que escrevessem como cada um funciona. Ao tentar explicar, as notas caíram.\n\nO teste: feche o material, escolha um tópico que você acha que domina e explique em voz alta, pra alguém ou pra parede. Anote onde travou. É o que volta pro estudo de amanhã.\n\nSalva pra próxima revisão, e manda pra quem diz que entendeu, só não sabe explicar.\n\nFonte: Rozenblit e Keil, \"The misunderstood limits of folk science: an illusion of explanatory depth\", Cognitive Science, 2002.\n\n@metodointento",
+      "imagens": [
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/30-16-12-qua-quem-aprende-e-quem-finge-que-estuda/01.jpg",
+          "alt_text": "Capa: Isso aqui diferencia quem aprende de quem finge que estuda. Imagem: Mão com pincel escrevendo d = m/V num quadro branco, close. Gerada na Algrow (nano-banana-pro) em 11/12/2026."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/30-16-12-qua-quem-aprende-e-quem-finge-que-estuda/02.jpg",
+          "alt_text": "Explique d = m/V sem olhar. A fórmula da densidade. Por que massa dividida por volume? Você consegue explicar?"
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/30-16-12-qua-quem-aprende-e-quem-finge-que-estuda/03.jpg",
+          "alt_text": "Travou? Você reconhece, mas não aprendeu. Yale, 2002: as pessoas se davam nota alta por entender a descarga. Ao tentar explicar, a nota caiu."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/30-16-12-qua-quem-aprende-e-quem-finge-que-estuda/04.jpg",
+          "alt_text": "O teste, em voz alta. Feche o material: Um tópico que você acha que domina; Explique pra alguém: Ou pra parede, como numa aula; Anote onde travou: É o que você estuda amanhã."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/30-16-12-qua-quem-aprende-e-quem-finge-que-estuda/05.jpg",
+          "alt_text": "Conhece alguém que diz “eu entendi, só não sei explicar”? Salva e manda este post para essa pessoa hoje."
+        }
+      ],
+      "status": "agendado",
+      "palavra_chave": "Salvar e enviar, sem palavra-chave",
+      "pasta": "30 - 16-12 qua - quem aprende e quem finge que estuda",
+      "aprovado_em": "2026-12-11T01:25:45-03:00",
+      "container_id": null,
+      "media_id": null,
+      "permalink": null,
+      "publicado_em": null,
+      "erro": null,
+      "tentativas": 0
+    },
+    {
+      "id": "2026-12-17-aluno-A31-F2-lote2",
+      "lote": "lote2",
+      "publicar_em": "2026-12-17T19:00:00-03:00",
+      "legenda": "Perdeu um dia de estudo? Seu hábito não morreu. Quase ninguém segura a rotina até ela virar hábito.\n\nQuanto tempo isso leva foi medido.\n\nEm 2010, pesquisadores da University College London acompanharam universitários criando um hábito novo por 12 semanas. O hábito levou 66 dias para ficar automático, na mediana, e o tempo variou muito de pessoa para pessoa. Os famosos 21 dias não aparecem lá.\n\nO achado que mais ajuda: perder um dia não mudou a formação do hábito. Quem falhava com frequência, sim.\n\nEntão volte no dia seguinte, sem esperar a segunda. Se o dia estiver curto, volte menor, com dez minutos no horário de sempre. E não deixe virar dois dias seguidos.\n\nNa Intento, seu mentor vê no relatório semanal quando a semana escapou e ajusta o plano com você. No link da bio tem a aplicação para a nossa assessoria. As vagas são limitadas a 100 alunos por ano.\n\nFonte: Lally, van Jaarsveld, Potts e Wardle, \"How are habits formed: Modelling habit formation in the real world\", European Journal of Social Psychology, 2010.\n\n@metodointento",
+      "imagens": [
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/31-17-12-qui-perdeu-um-dia-de-estudo/01.jpg",
+          "alt_text": "Capa: Perdeu um dia de estudo? Seu hábito não morreu. Imagem: ."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/31-17-12-qui-perdeu-um-dia-de-estudo/02.jpg",
+          "alt_text": "Quase ninguém segura a rotina até virar hábito. Quanto tempo leva? Isso foi medido."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/31-17-12-qui-perdeu-um-dia-de-estudo/03.jpg",
+          "alt_text": "Um hábito novo levou 66 dias. Na mediana, na University College London, em 2010. Os famosos 21 dias não aparecem lá."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/31-17-12-qui-perdeu-um-dia-de-estudo/04.jpg",
+          "alt_text": "Faltar um dia não atrapalhou. No mesmo estudo. Quem falhava toda hora, sim."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/31-17-12-qui-perdeu-um-dia-de-estudo/05.jpg",
+          "alt_text": "Como voltar amanhã. Sem esperar a segunda: O dia seguinte já serve; Menor que o normal: Dez minutos no horário de sempre; Sem deixar virar dois: Dois seguidos começam a virar costume."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/31-17-12-qui-perdeu-um-dia-de-estudo/06.jpg",
+          "alt_text": "Na Intento, a semana ruim tem ajuste. Seu mentor vê no relatório semanal e ajusta o plano com você."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/31-17-12-qui-perdeu-um-dia-de-estudo/07.jpg",
+          "alt_text": "Quer uma rotina que aguenta a semana ruim? Comenta APLICAÇÃO. da nossa assessoria no link da bio. As vagas são limitadas a 100 alunos por ano."
+        }
+      ],
+      "status": "agendado",
+      "palavra_chave": "APLICAÇÃO",
+      "pasta": "31 - 17-12 qui - perdeu um dia de estudo",
+      "aprovado_em": "2026-12-11T01:25:45-03:00",
+      "container_id": null,
+      "media_id": null,
+      "permalink": null,
+      "publicado_em": null,
+      "erro": null,
+      "tentativas": 0
+    },
+    {
+      "id": "2026-12-18-aluno-A32-F2-lote2",
+      "lote": "lote2",
+      "publicar_em": "2026-12-18T19:00:00-03:00",
+      "legenda": "Quanto você acha que vai lembrar, daqui a uma semana, do que estudou hoje? Quase todo mundo chuta metade.\n\nNum estudo de 2008, na Purdue, universitários aprenderam palavras em suaíli. Quem seguiu tentando lembrar cada palavra guardou cerca de 80% uma semana depois. Quem recordou uma vez só e parou guardou 35%. E todos previram que lembrariam cerca de metade.\n\nO teste da folha em branco usa isso. Estude o tópico uma vez, com atenção. Feche o material e escreva numa folha em branco tudo o que lembrar. Depois compare: o que faltou volta amanhã. Na semana seguinte, faça de novo.\n\nSalva pra próxima revisão, e manda pra quem relê tudo na véspera.\n\nFonte: Karpicke e Roediger, \"The critical importance of retrieval for learning\", Science, 2008, como descrito em Karpicke, Butler e Roediger, Memory, 2009.\n\n@metodointento",
+      "imagens": [
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/32-18-12-sex-por-que-voce-esquece/01.jpg",
+          "alt_text": "Capa: Por que você esquece o que estudou numa semana. Imagem: ."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/32-18-12-sex-por-que-voce-esquece/02.jpg",
+          "alt_text": "Quanto você acha que vai lembrar daqui a uma semana?. Do que você estudou hoje."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/32-18-12-sex-por-que-voce-esquece/03.jpg",
+          "alt_text": "Quem seguiu se testando lembrou 80%. Quem parou cedo, 35%. E todos tinham chutado 50%. Purdue, 2008, com palavras em suaíli."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/32-18-12-sex-por-que-voce-esquece/04.jpg",
+          "alt_text": "O teste da folha em branco. Na semana seguinte, faça de novo. Estude uma vez: Com atenção; Feche e escreva tudo: Numa folha em branco, sem olhar; Compare: O que faltou volta amanhã."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/lote2/32-18-12-sex-por-que-voce-esquece/05.jpg",
+          "alt_text": "Conhece alguém que relê tudo na véspera? Salva e manda este post para essa pessoa hoje."
+        }
+      ],
+      "status": "agendado",
+      "palavra_chave": "Salvar e enviar, sem palavra-chave",
+      "pasta": "32 - 18-12 sex - por que voce esquece",
+      "aprovado_em": "2026-12-11T01:25:45-03:00",
+      "container_id": null,
+      "media_id": null,
+      "permalink": null,
+      "publicado_em": null,
+      "erro": null,
+      "tentativas": 0
     }
   ]
 }
