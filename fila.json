@@ -1105,7 +1105,7 @@
           "alt_text": "Quer alguém olhando seus erros em 2027? Comenta APLICAÇÃO. da nossa assessoria no link da bio. As vagas são limitadas a 100 alunos por ano."
         }
       ],
-      "status": "agendado",
+      "status": "atrasado",
       "palavra_chave": "APLICAÇÃO",
       "pasta": "25 - 11-12 sex - mais um ano no cursinho",
       "aprovado_em": "2026-12-11T01:25:45-03:00",
@@ -1113,7 +1113,7 @@
       "media_id": null,
       "permalink": null,
       "publicado_em": null,
-      "erro": null,
+      "erro": "a rodada chegou 8:08:05 depois do horário",
       "tentativas": 0
     },
     {
