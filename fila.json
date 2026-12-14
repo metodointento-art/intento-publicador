@@ -1197,7 +1197,7 @@
           "alt_text": "Conhece alguém que vive comparando a prova com a dos outros? Salva e manda este post para essa pessoa hoje."
         }
       ],
-      "status": "agendado",
+      "status": "atrasado",
       "palavra_chave": "Salvar e enviar, sem palavra-chave",
       "pasta": "27 - 13-12 dom - todo mundo foi bem menos voce",
       "aprovado_em": "2026-12-11T01:25:45-03:00",
@@ -1205,7 +1205,7 @@
       "media_id": null,
       "permalink": null,
       "publicado_em": null,
-      "erro": null,
+      "erro": "a rodada chegou 5:58:24 depois do horário",
       "tentativas": 0
     },
     {
