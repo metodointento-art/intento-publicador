@@ -1243,7 +1243,7 @@
           "alt_text": "Quer começar 2027 com um plano de verdade? Comenta APLICAÇÃO. da nossa assessoria no link da bio. As vagas são limitadas a 100 alunos por ano."
         }
       ],
-      "status": "agendado",
+      "status": "atrasado",
       "palavra_chave": "APLICAÇÃO",
       "pasta": "28 - 14-12 seg - meta de 2027 nao sai do papel",
       "aprovado_em": "2026-12-11T01:25:45-03:00",
@@ -1251,7 +1251,7 @@
       "media_id": null,
       "permalink": null,
       "publicado_em": null,
-      "erro": null,
+      "erro": "a rodada chegou 12:18:13 depois do horário",
       "tentativas": 0
     },
     {
