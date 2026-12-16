@@ -1285,7 +1285,7 @@
           "alt_text": "Conhece alguém que começa a estudar em janeiro? Salva e manda este post para essa pessoa hoje."
         }
       ],
-      "status": "agendado",
+      "status": "atrasado",
       "palavra_chave": "SALVA",
       "pasta": "29 - 15-12 ter - voce revisa na hora errada",
       "aprovado_em": "2026-12-11T01:25:45-03:00",
@@ -1293,7 +1293,7 @@
       "media_id": null,
       "permalink": null,
       "publicado_em": null,
-      "erro": null,
+      "erro": "a rodada chegou 8:06:16 depois do horário",
       "tentativas": 0
     },
     {
