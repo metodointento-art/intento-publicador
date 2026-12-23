@@ -1073,7 +1073,7 @@
     {
       "id": "2026-12-11-aluno-A25-F2-lote2",
       "lote": "lote2",
-      "publicar_em": "2026-12-11T19:00:00-03:00",
+      "publicar_em": "2026-12-30T19:00:00-03:00",
       "legenda": "Mais um ano no cursinho vai mudar o quê? Antes de repetir 2026, vale desconfiar de duas certezas.\n\n“Em 2027 eu já chego na frente.” Em fevereiro, a matéria recomeça pra turma toda, inclusive a parte que você já sabe.\n\n“Faltou eu me esforçar mais.” Esforço você teve. A pergunta é pra onde ele foi: mais horas na matéria que você já sabe, ou horas nos seus erros, com questão corrigida.\n\nAntes de fazer a mesma coisa por mais um ano, se pergunte: o que eu fiz que não deu certo? E como vou saber que estou no caminho certo, antes de o simulado dizer?\n\nNa Intento, quem responde é o seu mentor, aprovado em medicina. Ele olha o que não deu certo e ajusta seu plano toda semana no app. No link da bio tem a aplicação para a nossa assessoria. As vagas são limitadas a 100 alunos por ano.\n\n@metodointento",
       "imagens": [
         {
@@ -1105,7 +1105,7 @@
           "alt_text": "Quer alguém olhando seus erros em 2027? Comenta APLICAÇÃO. da nossa assessoria no link da bio. As vagas são limitadas a 100 alunos por ano."
         }
       ],
-      "status": "atrasado",
+      "status": "agendado",
       "palavra_chave": "APLICAÇÃO",
       "pasta": "25 - 11-12 sex - mais um ano no cursinho",
       "aprovado_em": "2026-12-11T01:25:45-03:00",
@@ -1113,13 +1113,13 @@
       "media_id": null,
       "permalink": null,
       "publicado_em": null,
-      "erro": "a rodada chegou 8:08:05 depois do horário",
+      "erro": null,
       "tentativas": 0
     },
     {
       "id": "2026-12-12-aluno-A26-F2-lote2",
       "lote": "lote2",
-      "publicar_em": "2026-12-12T19:00:00-03:00",
+      "publicar_em": "2026-12-31T19:00:00-03:00",
       "legenda": "Pare de perder tempo assistindo aula. O maior erro de quem quer medicina é assistir horas de forma passiva.\n\nAchando que absorve tudo por osmose. Em Harvard, mediram a sensação e a nota.\n\nOs mesmos alunos de física passaram por dois tipos de aula. Numa, um professor muito bem avaliado explicava. Na outra, eles resolviam problemas em grupo, com o professor ajudando. Na aula explicada, acharam que aprenderam mais. No teste, a nota foi maior na outra.\n\nVer alguém resolver parece fácil, porque cada passo faz sentido. Na prova, ninguém mostra o próximo.\n\nDá pra usar a videoaula a seu favor: quando o professor for resolver, pause e tente sozinho. Depois compare.\n\nSalva pra próxima aula, e manda pra quem assiste tudo em velocidade dobrada.\n\nFonte: Deslauriers, McCarty, Miller, Callaghan e Kestin, \"Measuring actual learning versus feeling of learning in response to being actively engaged in the classroom\", PNAS, 2019.\n\n@metodointento",
       "imagens": [
         {
@@ -1151,7 +1151,7 @@
           "alt_text": "Conhece alguém que assiste aula em velocidade dobrada? Salva e manda este post para essa pessoa hoje."
         }
       ],
-      "status": "atrasado",
+      "status": "agendado",
       "palavra_chave": "Salvar e enviar, sem palavra-chave",
       "pasta": "26 - 12-12 sab - pare de maratonar videoaula",
       "aprovado_em": "2026-12-11T01:25:45-03:00",
@@ -1159,13 +1159,13 @@
       "media_id": null,
       "permalink": null,
       "publicado_em": null,
-      "erro": "a rodada chegou 6:52:48 depois do horário",
+      "erro": null,
       "tentativas": 0
     },
     {
       "id": "2026-12-13-aluno-A27-F2-lote2",
       "lote": "lote2",
-      "publicar_em": "2026-12-13T19:00:00-03:00",
+      "publicar_em": "2027-01-01T19:00:00-03:00",
       "legenda": "Depois do Enem, parece que todo mundo foi bem. Esse incômodo tem 70 anos de pesquisa.\n\nE começa por uma coisa que falta até janeiro: a sua nota.\n\nEm 1954, o psicólogo Leon Festinger descreveu a regra: quando não existe uma medida objetiva, a pessoa se avalia comparando com os outros. Até a nota oficial sair, a única medida à mão é o grupo.\n\nE a comparação cobra. Em 2013, pesquisadores da Universidade de Michigan mandaram mensagens de texto 5 vezes por dia, por duas semanas, para 82 jovens. Quanto mais eles tinham usado o Facebook desde a mensagem anterior, pior se sentiam na seguinte. Conversar pessoalmente não teve esse efeito.\n\nO grupo ainda mostra só um recorte: quem foi bem conta, quem foi mal fica quieto. É com esse recorte que você se compara.\n\nTroque a régua. Compare a prova com o seu último simulado: o que subiu e o que ainda trava. Esse número é seu e serve para 2027, passe você agora ou não.\n\nSalva pros dias de grupo agitado, e manda pra quem está se comparando com todo mundo.\n\nFontes: Festinger, \"A theory of social comparison processes\", Human Relations, 1954. Kross e colegas, \"Facebook use predicts declines in subjective well-being in young adults\", PLOS ONE, 2013.\n\n@metodointento",
       "imagens": [
         {
@@ -1197,7 +1197,7 @@
           "alt_text": "Conhece alguém que vive comparando a prova com a dos outros? Salva e manda este post para essa pessoa hoje."
         }
       ],
-      "status": "atrasado",
+      "status": "agendado",
       "palavra_chave": "Salvar e enviar, sem palavra-chave",
       "pasta": "27 - 13-12 dom - todo mundo foi bem menos voce",
       "aprovado_em": "2026-12-11T01:25:45-03:00",
@@ -1205,13 +1205,13 @@
       "media_id": null,
       "permalink": null,
       "publicado_em": null,
-      "erro": "a rodada chegou 5:58:24 depois do horário",
+      "erro": null,
       "tentativas": 0
     },
     {
       "id": "2026-12-14-aluno-A28-F2-lote2",
       "lote": "lote2",
-      "publicar_em": "2026-12-14T19:00:00-03:00",
+      "publicar_em": "2027-01-02T19:00:00-03:00",
       "legenda": "“Em 2027 vai ser diferente” é meta. Quase ninguém faz o que decidiu, e um experimento de 1997 achou o que muda isso.\n\nNa Universidade de Munique, estudantes tinham dois dias depois da véspera de Natal para escrever um relatório sobre ela. Metade decidiu antes quando e onde ia escrever, como “logo depois do café, num canto quieto da sala”. Entre os relatórios que voltaram, 71% desse grupo foram escritos no prazo. Do outro grupo, 32%. Uma revisão de 2006, com 94 estudos, achou o mesmo efeito.\n\nPara 2027, fica assim: “Se for segunda, depois do almoço, na sala, faço a lista de funções.”\n\nNa Intento, seu mentor é aprovado em medicina e monta com você o plano de cada semana no app. No link da bio tem a aplicação para a nossa assessoria. As vagas são limitadas a 100 alunos por ano.\n\nFontes: Gollwitzer e Brandstätter, \"Implementation intentions and effective goal pursuit\", Journal of Personality and Social Psychology, 1997. Gollwitzer e Sheeran, Advances in Experimental Social Psychology, 2006.\n\n@metodointento",
       "imagens": [
         {
@@ -1243,7 +1243,7 @@
           "alt_text": "Quer começar 2027 com um plano de verdade? Comenta APLICAÇÃO. da nossa assessoria no link da bio. As vagas são limitadas a 100 alunos por ano."
         }
       ],
-      "status": "atrasado",
+      "status": "agendado",
       "palavra_chave": "APLICAÇÃO",
       "pasta": "28 - 14-12 seg - meta de 2027 nao sai do papel",
       "aprovado_em": "2026-12-11T01:25:45-03:00",
@@ -1251,13 +1251,13 @@
       "media_id": null,
       "permalink": null,
       "publicado_em": null,
-      "erro": "a rodada chegou 12:18:13 depois do horário",
+      "erro": null,
       "tentativas": 0
     },
     {
       "id": "2026-12-15-aluno-A29-F2-lote2",
       "lote": "lote2",
-      "publicar_em": "2026-12-15T19:00:00-03:00",
+      "publicar_em": "2027-01-03T19:00:00-03:00",
       "legenda": "Como chegar na prova sem esquecer o que você estudou em janeiro? De janeiro a novembro são dez meses.\n\nA data da revisão decide o que chega lá.\n\nEm 2008, pesquisadores da Universidade da Califórnia em San Diego testaram 1.354 pessoas pela internet. Cada uma aprendeu 32 fatos, revisou uma vez, de zero a 105 dias depois, e fez a prova de 7 dias a 1 ano depois da revisão.\n\nA data certa dependeu da prova. Prova em 7 dias: revisar 1 dia depois. Em 35 dias: 11 dias depois. Em 70 dias: 21. Em 1 ano: 21. Para o Enem de novembro, a primeira revisão do que você estuda agora é umas três semanas depois, e não no dia seguinte.\n\nCom o mesmo tempo de estudo, quem revisou na data certa lembrou 64% a mais do que quem revisou no mesmo dia. Só mudou o dia.\n\nSalva pra montar o seu calendário de 2027, e manda pra quem começa a estudar em janeiro.\n\nFonte: Cepeda, Vul, Rohrer, Wixted e Pashler, \"Spacing effects in learning: a temporal ridgeline of optimal retention\", Psychological Science, 2008.\n\n@metodointento",
       "imagens": [
         {
@@ -1285,7 +1285,7 @@
           "alt_text": "Conhece alguém que começa a estudar em janeiro? Salva e manda este post para essa pessoa hoje."
         }
       ],
-      "status": "atrasado",
+      "status": "agendado",
       "palavra_chave": "SALVA",
       "pasta": "29 - 15-12 ter - voce revisa na hora errada",
       "aprovado_em": "2026-12-11T01:25:45-03:00",
@@ -1293,7 +1293,7 @@
       "media_id": null,
       "permalink": null,
       "publicado_em": null,
-      "erro": "a rodada chegou 8:06:16 depois do horário",
+      "erro": null,
       "tentativas": 0
     },
     {
