@@ -1935,6 +1935,152 @@
       "publicado_em": null,
       "erro": null,
       "tentativas": 0
+    },
+    {
+      "id": "2027-01-04-aluno-C1-F2-conteudo",
+      "lote": "conteudo",
+      "publicar_em": "2027-01-04T19:00:00-03:00",
+      "legenda": "No Enem, dois alunos com o mesmo número de acertos podem tirar notas diferentes. Quem erra as fáceis fica com a menor.\n\nO guia do Inep explica: a nota considera a coerência das respostas. Espera-se que quem acerta as questões difíceis acerte também as fáceis. No exemplo do guia, dois participantes acertam cinco questões cada. O que acertou as fáceis e errou as difíceis fica com a nota maior.\n\nPor isso o básico de matemática não dá pra ignorar. Três conteúdos que estão na matriz do Enem e em que muita gente escorrega:\n\nPorcentagem. Sobe 20% e cai 20% não empata, porque a segunda porcentagem sai de outro número. R$ 100 viram R$ 120 e depois R$ 96.\n\nEscala. Em 1:50.000, cada centímetro do mapa vale 50.000 cm de verdade. Quatro centímetros são 200.000 cm, ou 2 km. O erro costuma estar na conversão.\n\nProporção inversa. Se 6 pedreiros fazem a obra em 10 dias, 12 fazem em 5. Dobrou a equipe, o tempo cai pela metade.\n\nFontes: Entenda a sua nota no Enem, Guia do Participante (Inep, 2021), seção 2.4, e a Matriz de Referência do Enem.\n\nSalva pra revisar, e manda pra quem só treina questão difícil.\n\n@metodointento",
+      "imagens": [
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/conteudo/c1-04-01-seg-3-conteudos-basicos-de-matematica-que-te-reprovam-no-enem/01.jpg",
+          "alt_text": "Capa: 3 conteúdos básicos de matemática que te reprovam no Enem. Imagem: ."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/conteudo/c1-04-01-seg-3-conteudos-basicos-de-matematica-que-te-reprovam-no-enem/02.jpg",
+          "alt_text": "Errar questão fácil custa mais?. No Enem, custa. A nota olha a coerência dos seus acertos."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/conteudo/c1-04-01-seg-3-conteudos-basicos-de-matematica-que-te-reprovam-no-enem/03.jpg",
+          "alt_text": "Mesmos 5 acertos, notas diferentes. Nota maior: Acertou as fáceis, Errou as difíceis; Nota menor: Errou as fáceis, Acertou as difíceis."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/conteudo/c1-04-01-seg-3-conteudos-basicos-de-matematica-que-te-reprovam-no-enem/04.jpg",
+          "alt_text": "1 Porcentagem. O erro é não perguntar “por cento de quê?”. Sobe 20% e cai 20%: R$ 100 viram R$ 96."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/conteudo/c1-04-01-seg-3-conteudos-basicos-de-matematica-que-te-reprovam-no-enem/05.jpg",
+          "alt_text": "2 Escala. O erro é esquecer de converter a unidade. Em 1:50.000, 4 cm no mapa são 2 km."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/conteudo/c1-04-01-seg-3-conteudos-basicos-de-matematica-que-te-reprovam-no-enem/06.jpg",
+          "alt_text": "3 Proporção inversa. O erro é multiplicar em vez de dividir. 6 pedreiros levam 10 dias. 12 levam 5, e não 20."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/conteudo/c1-04-01-seg-3-conteudos-basicos-de-matematica-que-te-reprovam-no-enem/07.jpg",
+          "alt_text": "Garante o básico antes do difícil. São questões que você sabe fazer. Errar nelas pesa na sua nota."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/conteudo/c1-04-01-seg-3-conteudos-basicos-de-matematica-que-te-reprovam-no-enem/08.jpg",
+          "alt_text": "Conhece alguém que só treina questão difícil? Salva e manda este post para essa pessoa hoje."
+        }
+      ],
+      "status": "agendado",
+      "palavra_chave": "SALVA",
+      "pasta": "C1 - 04-01 seg - 3 conteudos basicos de matematica que te reprovam no enem",
+      "aprovado_em": "2026-12-24T19:40:49-03:00",
+      "container_id": null,
+      "media_id": null,
+      "permalink": null,
+      "publicado_em": null,
+      "erro": null,
+      "tentativas": 0
+    },
+    {
+      "id": "2027-01-05-aluno-C2-F2-conteudo",
+      "lote": "conteudo",
+      "publicar_em": "2027-01-05T19:00:00-03:00",
+      "legenda": "Dá pra perder os mil pontos da redação do Enem sem errar uma vírgula. A lista do que zera é curta e é oficial.\n\nZera pelo que você escreveu: fugir totalmente do tema, trocar o tipo de texto (um poema ou só uma narração, em vez da dissertação) e pôr no meio uma parte deliberadamente desconectada do tema.\n\nZera pela folha: até 7 linhas escritas (texto insuficiente), Folha de Redação em branco, nome, assinatura ou rubrica fora do espaço próprio, e desenho, xingamento ou outra forma proposital de anulação. Texto ilegível e texto escrito quase todo em língua estrangeira também zeram.\n\nUm detalhe que pouca gente sabe: as linhas copiadas dos textos da prova não entram na contagem. Quem copia muito pode cair no limite das 7 linhas.\n\nJá a proposta de intervenção que desrespeita os direitos humanos é penalizada na competência 5.\n\nFonte: A Redação do Enem 2026, Cartilha do Participante, do Inep, páginas 7 e 8. A cartilha sai de novo a cada edição, então confere a de 2027 quando ela for publicada.\n\nSalva pra reler na semana da prova, e manda pra quem vai fazer o Enem este ano.\n\n@metodointento",
+      "imagens": [
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/conteudo/c2-05-01-ter-voce-sabe-o-que-zera-a-redacao-do-enem/01.jpg",
+          "alt_text": "Capa: Você sabe o que zera a redação do Enem?. Imagem: ."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/conteudo/c2-05-01-ter-voce-sabe-o-que-zera-a-redacao-do-enem/02.jpg",
+          "alt_text": "Dá pra tirar zero escrevendo bem?. Dá. A cartilha do Inep lista o que zera a redação."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/conteudo/c2-05-01-ter-voce-sabe-o-que-zera-a-redacao-do-enem/03.jpg",
+          "alt_text": "Zera pelo que você escreveu. Fugir do tema: O texto inteiro fala de outro assunto; Trocar o tipo de texto: Um poema ou só uma história, por exemplo; Trecho solto, de propósito: Uma parte sem ligação com o tema pedido."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/conteudo/c2-05-01-ter-voce-sabe-o-que-zera-a-redacao-do-enem/04.jpg",
+          "alt_text": "Zera pela folha. Até 7 linhas: Conta como texto insuficiente; Folha em branco: Só vale a Folha de Redação; Nome ou assinatura: Fora do espaço próprio, anula; Desenho ou xingamento: É anulação de propósito."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/conteudo/c2-05-01-ter-voce-sabe-o-que-zera-a-redacao-do-enem/05.jpg",
+          "alt_text": "Linha copiada da prova não conta. As linhas copiadas saem da contagem. Se sobrarem 7 ou menos, é zero."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/conteudo/c2-05-01-ter-voce-sabe-o-que-zera-a-redacao-do-enem/06.jpg",
+          "alt_text": "E o que tira ponto sem zerar. Proposta que fere os direitos humanos perde ponto na competência 5."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/conteudo/c2-05-01-ter-voce-sabe-o-que-zera-a-redacao-do-enem/07.jpg",
+          "alt_text": "Conhece alguém que vai fazer o Enem este ano? Salva e manda este post para essa pessoa hoje."
+        }
+      ],
+      "status": "agendado",
+      "palavra_chave": "SALVA",
+      "pasta": "C2 - 05-01 ter - voce sabe o que zera a redacao do enem",
+      "aprovado_em": "2026-12-24T19:40:49-03:00",
+      "container_id": null,
+      "media_id": null,
+      "permalink": null,
+      "publicado_em": null,
+      "erro": null,
+      "tentativas": 0
+    },
+    {
+      "id": "2027-01-06-aluno-C3-F2-conteudo",
+      "lote": "conteudo",
+      "publicar_em": "2027-01-06T19:00:00-03:00",
+      "legenda": "No vestibular de medicina do Einstein, a prova escrita vale 75% da nota final. Os outros 25% vêm de entrevistas.\n\nA 1ª fase é uma prova só, de cinco horas. São 50 questões de múltipla escolha, que valem 50 pontos. Depois vêm 5 dissertativas, que valem 30, e a redação fica com os 20 que faltam.\n\nPortuguês tem dez questões de múltipla escolha e matemática tem outras dez. As outras seis matérias têm cinco cada. As cinco dissertativas cobrem biologia, química, física, matemática e inglês.\n\nQuem é convocado para a 2ª fase passa pelas Múltiplas Minientrevistas: oito estações, com dois minutos para ler o caso e seis para conversar. O manual diz que não existem respostas certas ou erradas, e cita comunicação, empatia, pensamento crítico e ética entre o que pode ser avaliado.\n\nO Enem do ano anterior, sem a redação, pode valer 20% da nota da 1ª fase para quem autoriza. A faculdade calcula com e sem ele e fica com a maior.\n\nFonte: Manual do Candidato do Vestibular Unificado 2027 da Faculdade Israelita de Ciências da Saúde Albert Einstein, páginas 17, 24, 25 e 30 a 32. As regras podem mudar no vestibular 2028, então leia o manual novo quando ele sair.\n\nNa Intento, seu mentor, aprovado em medicina, monta com você o plano para a prova que você vai prestar. No link da bio tem a aplicação para a nossa assessoria. As vagas são limitadas a 100 alunos por ano.\n\n@metodointento",
+      "imagens": [
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/conteudo/c3-06-01-qua-no-einstein-25-da-sua-nota-e-entrevista/01.jpg",
+          "alt_text": "Capa: Como é a prova de medicina do Einstein?. Imagem: ."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/conteudo/c3-06-01-qua-no-einstein-25-da-sua-nota-e-entrevista/02.jpg",
+          "alt_text": "A prova escrita decide sozinha?. No Einstein, não. Um quarto da nota vem de entrevistas."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/conteudo/c3-06-01-qua-no-einstein-25-da-sua-nota-e-entrevista/03.jpg",
+          "alt_text": "A 1ª fase cabe num dia só. Cinco horas de prova, valendo 100 pontos. 50 de múltipla escolha: Pontos 50; 5 dissertativas: Pontos 30; 1 redação: Pontos 20."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/conteudo/c3-06-01-qua-no-einstein-25-da-sua-nota-e-entrevista/04.jpg",
+          "alt_text": "O que cai em cada parte. Português e matemática: Dez questões de múltipla escolha cada; As outras seis matérias: Cinco questões de múltipla escolha cada; As cinco dissertativas: Biologia, química, física, matemática e inglês."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/conteudo/c3-06-01-qua-no-einstein-25-da-sua-nota-e-entrevista/05.jpg",
+          "alt_text": "Depois vêm 8 entrevistas. O nome é Múltiplas Minientrevistas. Dois minutos pra ler, seis pra conversar."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/conteudo/c3-06-01-qua-no-einstein-25-da-sua-nota-e-entrevista/06.jpg",
+          "alt_text": "Nelas, não existe resposta certa. Avaliam comunicação, empatia, ética e raciocínio. A nota final é 75% prova e 25% entrevista."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/conteudo/c3-06-01-qua-no-einstein-25-da-sua-nota-e-entrevista/07.jpg",
+          "alt_text": "O Enem só entra se ajudar. Ele pode valer 20% da nota da 1ª fase. Se baixar a sua nota, fica de fora."
+        },
+        {
+          "url": "https://pdf-host-meta-01.vercel.app/ig/conteudo/c3-06-01-qua-no-einstein-25-da-sua-nota-e-entrevista/08.jpg",
+          "alt_text": "Quer um mentor que monta com você o plano pra essa prova? Comenta APLICAÇÃO. da nossa assessoria no link da bio. As vagas são limitadas a 100 alunos por ano."
+        }
+      ],
+      "status": "agendado",
+      "palavra_chave": "APLICAÇÃO",
+      "pasta": "C3 - 06-01 qua - no einstein 25 da sua nota e entrevista",
+      "aprovado_em": "2026-12-24T19:40:49-03:00",
+      "container_id": null,
+      "media_id": null,
+      "permalink": null,
+      "publicado_em": null,
+      "erro": null,
+      "tentativas": 0
     }
   ]
 }
