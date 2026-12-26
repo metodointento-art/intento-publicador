@@ -1561,14 +1561,14 @@
           "alt_text": "Conhece alguém que vive errando por bobeira? Salva e manda este post para essa pessoa hoje."
         }
       ],
-      "status": "agendado",
+      "status": "publicado",
       "palavra_chave": "SALVA",
       "pasta": "44 - 26-12 sab - por que voce erra o que ja sabe",
       "aprovado_em": "2026-12-24T19:11:49-03:00",
-      "container_id": null,
-      "media_id": null,
-      "permalink": null,
-      "publicado_em": null,
+      "container_id": "17957236380360306",
+      "media_id": "18161952142521518",
+      "permalink": "https://www.instagram.com/p/DhbYDeiFOYr/",
+      "publicado_em": "2026-12-26T19:00:34-03:00",
       "erro": null,
       "tentativas": 0
     },
